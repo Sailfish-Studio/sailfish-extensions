@@ -25,8 +25,8 @@
     "download-translations": "node development/download-translations.js"
   },
   "dependencies": {
-    "@sailfish/types": "workspace:*",
-    "@sailfish/scratchblocks": "^3.6.7",
+    "@sailfish/types": "github:Sailfish-Studio/sailfish-types#master",
+    "@sailfish/scratchblocks": "github:Sailfish-Studio/sailfish-scratchblocks#main",
     "adm-zip": "^0.5.16",
     "chokidar": "^4.0.3",
     "ejs": "^3.1.10",
@@ -36,10 +36,10 @@
     "express": "^5.1.0",
     "image-size": "^2.0.2",
     "markdown-it": "^14.1.0",
-    "@sailfish/json": "workspace:*"
+    "@sailfish/json": "github:Sailfish-Studio/sailfish-json#main"
   },
   "devDependencies": {
-    "@sailfish/types": "workspace:*",
+    "@sailfish/types": "github:Sailfish-Studio/sailfish-types#master",
     "@transifex/api": "^7.1.5",
     "prettier": "^3.6.0",
     "spdx-expression-parse": "^4.0.0",
