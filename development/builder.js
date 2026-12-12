@@ -6,7 +6,7 @@ import AdmZip from "adm-zip";
 import chokidar from "chokidar";
 import spdxParser from "spdx-expression-parse";
 import { imageSize } from "image-size";
-import ExtendedJSON from "@turbowarp/json";
+import ExtendedJSON from "@sailfish/json";
 import compatibilityAliases from "./compatibility-aliases.js";
 import parseMetadata from "./parse-extension-metadata.js";
 import parseTranslations from "./parse-extension-translations.js";
@@ -901,7 +901,7 @@ class Builder {
     // Don't rely on node_modules being stored in a specific location or having a specific structure
     // so that this works when we are a dependency in a bigger npm tree.
     const scratchblocksPath = urlUtil.fileURLToPath(
-      import.meta.resolve("@turbowarp/scratchblocks")
+      import.meta.resolve("@sailfish/scratchblocks")
     );
     build.files["/docs-internal/scratchblocks.js"] = new BuildFile(
       scratchblocksPath
