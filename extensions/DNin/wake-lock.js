@@ -36,7 +36,7 @@
       return {
         id: "dninwakelock",
         name: Scratch.translate("Wake Lock"),
-        docsURI: "https://extensions.turbowarp.org/DNin/wake-lock",
+        docsURI: "https://extensions.sailfish.studio/DNin/wake-lock",
         externalCommunication: false,
         blocks: [
           {

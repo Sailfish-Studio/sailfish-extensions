@@ -29,7 +29,7 @@
       // Permission is checked earlier.
       // eslint-disable-next-line extension/check-can-fetch
       ws = new WebSocket(uri);
-    } catch (e) {
+    } catch {
       return {
         expires: 0,
         value: false,
@@ -96,7 +96,7 @@
             arguments: {
               SERVER: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "wss://clouddata.turbowarp.org",
+                defaultValue: "wss://clouddata.sailfish.studio",
               },
             },
           },

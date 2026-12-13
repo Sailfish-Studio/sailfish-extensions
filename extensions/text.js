@@ -441,7 +441,7 @@
             arguments: {
               STRING: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "turbowarp",
+                defaultValue: "sailfish",
               },
               POSITION: {
                 type: Scratch.ArgumentType.STRING,

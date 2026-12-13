@@ -386,7 +386,7 @@
             arguments: {
               URL: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://extensions.turbowarp.org/dango.png",
+                defaultValue: "https://extensions.sailfish.studio/dango.png",
               },
             },
           },
@@ -400,7 +400,7 @@
             arguments: {
               URL: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://extensions.turbowarp.org/dango.png",
+                defaultValue: "https://extensions.sailfish.studio/dango.png",
               },
             },
           },
@@ -939,7 +939,7 @@
         args.ITEM === "list scrolling" ||
         // Old version of this extension had "list scroll rule" in the menu so
         // we'll support either.
-        // https://github.com/TurboWarp/extensions/pull/2262
+        // https://github.com/Sailfish-Studio/sailfish-extensions/pull/2262
         args.ITEM === "list scroll rule"
       ) {
         if (allowScrolling === "hidden") {

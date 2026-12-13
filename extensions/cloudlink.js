@@ -10,7 +10,7 @@
   Based on https://github.com/Mistium/extensions.mistium/blob/main/files%2FCloudlink4_Improved.js. 
   Copyright (c) Mistium 2025.
   
-  CloudLink Extension for TurboWarp v0.1.2.
+  CloudLink Extension for Sailfish Studio v0.1.2.
 
   This extension should be fully compatible with projects developed using
   extensions S4.1, S4.0, and B3.0.
@@ -76,7 +76,7 @@
   The extension will auto-generate a version string by using generateVersionString().
   */
   const version = {
-    editorType: "TurboWarp",
+    editorType: "Sailfish Studio",
     versionNumber: 2,
     versionString: "0.1.3", // Styling/Parity and Translation Strings Update
   };
@@ -1067,7 +1067,7 @@
             arguments: {
               url: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://extensions.turbowarp.org/hello.txt",
+                defaultValue: "https://extensions.sailfish.studio/hello.txt",
               },
             },
           },
@@ -1086,7 +1086,7 @@
               },
               url: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://extensions.turbowarp.org/hello.txt",
+                defaultValue: "https://extensions.sailfish.studio/hello.txt",
               },
               data: {
                 type: Scratch.ArgumentType.STRING,

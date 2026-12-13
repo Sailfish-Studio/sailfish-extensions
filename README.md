@@ -1,8 +1,8 @@
-# TurboWarp Extension Gallery
+# Sailfish Studio Extension Gallery
 
-User-contributed unsandboxed extension gallery for TurboWarp.
+User-contributed unsandboxed extension gallery for Sailfish Studio.
 
-https://extensions.turbowarp.org/
+https://extensions.sailfish.studio/
 
 ## Contributing
 
@@ -17,3 +17,23 @@ Sample projects (in the `samples` folder) are licensed under [CC-BY 4.0](./licen
 Everything else, such as the extension images, development server, and website are licensed under the [GNU General Public License version 3](licenses/GPL-3.0.txt).
 
 See [images/README.md](images/README.md) for attribution information for each image.
+
+## Development
+
+Requires [Bun](https://bun.sh/) (`bun install` uses the committed `bun.lock`).
+
+```bash
+bun install
+bun run start      # development server on http://localhost:8000/
+bun run build      # static gallery -> build/, translations -> build-l10n/
+bun run validate   # extension metadata/license/import validation
+bun run typecheck  # tsc --noEmit
+bun run test       # vitest run
+bun run lint       # oxlint
+```
+
+TypeScript sources live in `extensions/*.ts` and are stripped to JavaScript by the
+build (`stripTypeScriptTypes`); community extensions are still authored as
+plain browser `<script>` JavaScript files in `extensions/`. The build tooling in
+`development/` is plain ESM JavaScript (migrating to TypeScript is tracked as
+remaining work).

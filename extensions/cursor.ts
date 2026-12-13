@@ -199,7 +199,7 @@
         });
       });
     }
-    getInfo() {
+    getInfo(): Scratch.Info {
       return {
         id: "MouseCursor",
         name: Scratch.translate("Mouse Cursor"),

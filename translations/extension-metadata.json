@@ -117,7 +117,7 @@
         "files@name": "Dateien",
         "gamejolt@description": "Blöcke, die mit der GameJolt-API interagieren. Inoffiziell.",
         "gamepad@description": "Greife direkt auf Gamepads zu, statt nur Knöpfe zu Tasten zu machen.",
-        "godslayerakp/http@description": "Volle Erweiterung, um mit Websites außerhalb von Turbowarp zu kommunizieren.",
+        "godslayerakp/http@description": "Volle Erweiterung, um mit Websites außerhalb von Sailfish Studio zu kommunizieren.",
         "godslayerakp/ws@description": "Verbinde dich manuell mit Websocket-Servern.",
         "iframe@description": "Zeige Webseiten oder HTML über der Bühne.",
         "itchio@description": "Blöcke, die mit der itch.io-Website interagieren. Inoffiziell.",

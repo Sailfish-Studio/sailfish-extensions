@@ -18,9 +18,9 @@
     for (var i = 0; i <= bytes.length - 3; i += 3) {
       // AAAAAAAA BBBBBBBB CCCCCCCC
       // 11122233 34445556 66777888
-      const a = bytes[i];
-      const b = bytes[i + 1];
-      const c = bytes[i + 2];
+      const a = bytes[i]!;
+      const b = bytes[i + 1]!;
+      const c = bytes[i + 2]!;
       buffer[ptr++] = 49 + (a >> 5);
       buffer[ptr++] = 49 + ((a >> 2) & 0b111);
       buffer[ptr++] = 49 + (((a & 0b11) << 1) | (b >> 7));
@@ -35,7 +35,7 @@
       case 1: {
         // AAAAAAAA
         // 11122233 3
-        const a = bytes[i];
+        const a = bytes[i]!;
         buffer[ptr++] = 49 + (a >> 5);
         buffer[ptr++] = 49 + ((a >> 2) & 0b111);
         buffer[ptr++] = 49 + ((a & 0b11) << 1);
@@ -45,8 +45,8 @@
       case 2: {
         // AAAAAAAA BBBBBBBB
         // 11122233 34445556 66
-        const a = bytes[i];
-        const b = bytes[i + 1];
+        const a = bytes[i]!;
+        const b = bytes[i + 1]!;
         buffer[ptr++] = 49 + (a >> 5);
         buffer[ptr++] = 49 + ((a >> 2) & 0b111);
         buffer[ptr++] = 49 + (((a & 0b11) << 1) | (b >> 7));

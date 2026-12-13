@@ -21,28 +21,28 @@ import sprite from [Link or data uri here]
 Imports a sprite into the project using a DataURI or link. Be mindful of sprite names; having two or more sprites with the same name can cause issues.
 
 ```scratch
-import image from [https://extensions.turbowarp.org/dango.png] name [Dango]
+import image from [https://extensions.sailfish.studio/dango.png] name [Dango]
 ```
 
 Imports a costume from a PNG, Bitmap, or JPEG. **Does not work with SVGS**. The costume imports into the current sprite/backdrop the user has selected.
 
 ```scratch
-import sound from [https://extensions.turbowarp.org/meow.mp3] name [Meow]
+import sound from [https://extensions.sailfish.studio/meow.mp3] name [Meow]
 ```
 
 Imports a sound from any Scratch-compatible sound file. The sound imports into the current sprite/backdrop the user has selected.
 
 ```scratch
-import project from [https://extensions.turbowarp.org/samples/Box2D.sb3]
+import project from [https://extensions.sailfish.studio/samples/Box2D.sb3]
 ```
 
 Imports a full project from a link. This project will completely replace the contents of the current one. If the project is unsandboxed, it will ask permission before swapping contents.
 
 ```scratch
-load extension from [https://extensions.turbowarp.org/utilities.js]
+load extension from [https://extensions.sailfish.studio/utilities.js]
 ```
 
-Imports any extension from a link. Extensions from the [Extension Gallery](https://extensions.turbowarp.org) can run unsandboxed, and don't require permission to import.
+Imports any extension from a link. Extensions from the [Extension Gallery](https://extensions.sailfish.studio) can run unsandboxed, and don't require permission to import.
 
 ## Other Ways to Modify The Project
 
@@ -104,4 +104,4 @@ Sets the values of lists. Accepts JSON arrays as inputs. If the specified list h
 (brightness of [ #ffffff] ::)
 ```
 
-Gets the brightness of a hex value. Reports a decimal between 0 and 255. To transfer this to a value between 0 and 100 (what TurboWarp uses), divide the output of the block by 2.55 and round.
+Gets the brightness of a hex value. Reports a decimal between 0 and 255. To transfer this to a value between 0 and 100 (what Sailfish Studio uses), divide the output of the block by 2.55 and round.

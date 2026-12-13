@@ -37,7 +37,7 @@
     }
   };
 
-  const STORAGE_PREFIX = "extensions.turbowarp.org/local-storage:";
+  const STORAGE_PREFIX = "extensions.sailfish.studio/local-storage:";
   const getStorageKey = () => `${STORAGE_PREFIX}${getNamespace()}`;
 
   type StoredValue = string | number | boolean;
@@ -80,7 +80,7 @@
         localStorage.setItem(
           getStorageKey(),
           JSON.stringify({
-            // If we find that turbowarp.org is commonly running out of shared space in local storage,
+            // If we find that sailfish.studio is commonly running out of shared space in local storage,
             // having a timestamp here makes it at least theoretically possible to delete storage based
             // on last used time.
             time: Math.round(Date.now() / 1000),
@@ -156,7 +156,7 @@
       return {
         id: "localstorage",
         name: Scratch.translate("Local Storage"),
-        docsURI: "https://extensions.turbowarp.org/local-storage",
+        docsURI: "https://extensions.sailfish.studio/local-storage",
         blocks: [
           {
             blockType: Scratch.BlockType.LABEL,

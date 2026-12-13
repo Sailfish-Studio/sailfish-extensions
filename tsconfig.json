@@ -1,11 +1,37 @@
 {
-  "files": [],
-  "references": [
-    {
-      "path": "./tsconfig/tsconfig.ts.json"
-    },
-    {
-      "path": "./tsconfig/tsconfig.js.json"
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "moduleDetection": "force",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "allowJs": true,
+    "checkJs": false,
+    "jsx": "react-jsx",
+    "types": ["node"],
+    "paths": {
+      "@sailfish/vm": ["./node_modules/@sailfish/types/index.d.ts"],
+      "@sailfish/render": ["./node_modules/@sailfish/types/index.d.ts"],
+      "@sailfish/svg": ["./node_modules/@sailfish/types/index.d.ts"],
+      "@sailfish/fonts": ["./node_modules/@sailfish/types/index.d.ts"],
+      "@sailfish/storage": ["./node_modules/@sailfish/types/index.d.ts"],
+      "@sailfish/audio": ["./node_modules/@sailfish/types/index.d.ts"],
+      "@sailfish/parser": ["./node_modules/@sailfish/types/index.d.ts"],
+      "@sailfish/blocks": ["./node_modules/@sailfish/types/index.d.ts"]
     }
-  ]
+  },
+  "files": ["node_modules/@sailfish/types/types/vm-extension.d.ts", "node_modules/@sailfish/types/types/scratchx-extension.d.ts", "globals.d.ts"],
+  "include": ["development/**/*.ts", "extensions/**/*.ts", "test/**/*.ts"],
+  "exclude": ["node_modules", "build", "build-l10n", "website", "samples", "translations"]
 }

@@ -4,7 +4,7 @@
 // By: cs2627883 <https://scratch.mit.edu/users/cs2627883/>
 // License: MIT
 
-// https://github.com/CS2627883/Turbowarp-Encoding-Extension/blob/main/Encoding.js
+// https://github.com/CS2627883/Sailfish Studio-Encoding-Extension/blob/main/Encoding.js
 
 (function (Scratch) {
   "use strict";

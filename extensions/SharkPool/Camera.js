@@ -418,7 +418,7 @@
     bindDrawable(drawable, name);
   };
 
-  // Turbowarp Extension Storage
+  // Sailfish Studio Extension Storage
   runtime.on("PROJECT_LOADED", () => {
     const stored = runtime.extensionStorage["SPcamera"];
     if (stored) {

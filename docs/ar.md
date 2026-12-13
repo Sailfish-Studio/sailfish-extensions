@@ -11,8 +11,8 @@
 
 ## Other information
 
- - It is generally recommended to use this extension with fps set to 0, which in turbowarp means running project at the screen refresh rate.
- - While exiting AR mode, there is a small chance TurboWarp will lose WebGL context. This problem has also been observed on other websites with AR and likely can't be fixed. If that happens, you can save the project, refresh the tab, load the project and continue.
+ - It is generally recommended to use this extension with fps set to 0, which in sailfish means running project at the screen refresh rate.
+ - While exiting AR mode, there is a small chance Sailfish Studio will lose WebGL context. This problem has also been observed on other websites with AR and likely can't be fixed. If that happens, you can save the project, refresh the tab, load the project and continue.
  - It isn't possible to be in AR mode and have video sensing enabled at the same time. Entering AR disables video sensing and makes it not toggleable until AR session ends.
 
 ## Blocks

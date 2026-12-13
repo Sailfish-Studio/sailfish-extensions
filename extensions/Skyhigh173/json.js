@@ -24,7 +24,7 @@
   const sampleJSON = {
     keyval: '{"key":"value"}',
     mulkeyval: '{"key":"value","key2":"value2"}',
-    list: '["scratch","TurboWarp"]',
+    list: '["scratch","Sailfish Studio"]',
     longList: '["apple","banana","orange"]',
     intList: "[1,2,3,4]",
     floatList: "[5.23, 214, 522, 61, 5.24, 62.2, 1, 51212, 0, 0]",
@@ -314,7 +314,7 @@
             arguments: {
               item: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "TurboWarp",
+                defaultValue: "Sailfish Studio",
               },
               json: {
                 type: Scratch.ArgumentType.STRING,
@@ -387,7 +387,7 @@
               },
               json: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: '["scratch","a","TurboWarp","a","a"]',
+                defaultValue: '["scratch","a","Sailfish Studio","a","a"]',
               },
             },
           },

@@ -19,6 +19,7 @@
       "https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-backend-webgl@4.22.0/dist/tf-backend-webgl.min.js"
     );
     await Scratch.external.importModule(
+      // @why published npm package name; it cannot be rebranded, it is an upstream dependency.
       "https://cdn.jsdelivr.net/npm/@turbowarp/tensorflow-models-face-detection@1.0.3-tw1/dist/face-detection.min.js"
     );
 

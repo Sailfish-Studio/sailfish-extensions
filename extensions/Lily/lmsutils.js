@@ -192,7 +192,7 @@
               },
               INPUTB: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "Turbowarp",
+                defaultValue: "Sailfish Studio",
               },
               STRING: {
                 type: Scratch.ArgumentType.STRING,
@@ -211,7 +211,7 @@
               },
               INPUTB: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "Turbowarp is brilliant!",
+                defaultValue: "Sailfish Studio is brilliant!",
               },
             },
           },

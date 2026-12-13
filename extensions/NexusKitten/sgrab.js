@@ -269,7 +269,7 @@
     async usergrab2(args) {
       try {
         const response = await Scratch.fetch(
-          `https://trampoline.turbowarp.org/api/users/${args.WHO}`
+          `https://trampoline.sailfish.studio/api/users/${args.WHO}`
         );
         if (!response.ok) {
           return "";
@@ -294,7 +294,7 @@
     async projectgrab(args) {
       try {
         const response = await Scratch.fetch(
-          `https://trampoline.turbowarp.org/api/projects/${args.WHO}`
+          `https://trampoline.sailfish.studio/api/projects/${args.WHO}`
         );
         if (!response.ok) {
           return "";
@@ -338,7 +338,7 @@
     async idtoname(args) {
       try {
         const response = await Scratch.fetch(
-          `https://trampoline.turbowarp.org/api/projects/${args.WHO}`
+          `https://trampoline.sailfish.studio/api/projects/${args.WHO}`
         );
         if (!response.ok) {
           return "";
@@ -352,7 +352,7 @@
     async idtoowner(args) {
       try {
         const response = await Scratch.fetch(
-          `https://trampoline.turbowarp.org/api/projects/${args.WHO}`
+          `https://trampoline.sailfish.studio/api/projects/${args.WHO}`
         );
         if (!response.ok) {
           return "";

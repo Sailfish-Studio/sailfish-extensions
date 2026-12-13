@@ -311,7 +311,7 @@
       this.runtimeVariables = Object.create(null);
     }
   }
-  // The expose format follows TurboWarp's convention of `ext_${extensionId}`.
+  // The expose format follows Sailfish Studio's convention of `ext_${extensionId}`.
   // Expose the extension on runtime for others to use.
   const extension = new TempVars();
   Scratch.vm.runtime.ext_lmsTempVars2 = extension;

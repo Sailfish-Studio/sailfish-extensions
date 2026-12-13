@@ -1,48 +1,56 @@
 {
   "name": "@sailfish/extensions",
   "version": "0.1.0",
-  "description": "Unsandboxed extensions for TurboWarp",
+  "description": "Unsandboxed extensions for the Sailfish Studio editor",
   "author": "Sailfish Studio",
   "license": "MIT AND LGPL-3.0-only AND GPL-3.0-only AND CC-BY-SA-4.0 AND CC-BY-4.0 AND CC-BY-2.5 AND CC0-1.0 AND Apache-2.0 AND MPL-2.0 AND BSD-3-Clause AND ISC",
   "private": true,
+  "type": "module",
   "exports": {
     "./builder": "./development/builder.js"
   },
-  "type": "module",
   "engines": {
     "node": "^22.13.0 || >=23.2.0"
   },
   "scripts": {
-    "start": "node development/server.js",
-    "dev": "node development/server.js",
-    "build": "node development/build-production.js",
-    "validate": "node development/validate.js",
-    "lint": "eslint development extensions --max-warnings=0",
+    "start": "bun development/server.js",
+    "dev": "bun development/server.js",
+    "build": "bun development/build-production.js",
+    "validate": "bun development/validate.js",
+    "lint": "oxlint",
     "format": "prettier . --write",
     "check-format": "prettier . --check",
-    "typecheck": "node development/typecheck.js",
-    "upload-translations": "node development/upload-translations.js",
-    "download-translations": "node development/download-translations.js"
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "upload-translations": "bun development/upload-translations.js",
+    "download-translations": "bun development/download-translations.js"
   },
   "dependencies": {
-    "@sailfish/types": "github:Sailfish-Studio/sailfish-types#master",
+    "@sailfish/json": "github:Sailfish-Studio/sailfish-json#main",
     "@sailfish/scratchblocks": "github:Sailfish-Studio/sailfish-scratchblocks#main",
-    "adm-zip": "^0.5.16",
-    "chokidar": "^4.0.3",
-    "ejs": "^3.1.10",
-    "eslint": "^9.39.1",
-    "espree": "^11.0.0",
-    "esquery": "^1.6.0",
-    "express": "^5.1.0",
-    "image-size": "^2.0.2",
-    "markdown-it": "^14.1.0",
-    "@sailfish/json": "github:Sailfish-Studio/sailfish-json#main"
+    "@sailfish/types": "github:Sailfish-Studio/sailfish-types#master",
+    "adm-zip": "^0.6.1",
+    "chokidar": "^6.0.1",
+    "ejs": "^7.0.2",
+    "espree": "^11.2.0",
+    "esquery": "^1.7.0",
+    "express": "^5.3.0",
+    "image-size": "^2.3.0",
+    "markdown-it": "^15.0.3"
   },
   "devDependencies": {
-    "@sailfish/types": "github:Sailfish-Studio/sailfish-types#master",
-    "@transifex/api": "^7.1.5",
-    "prettier": "^3.6.0",
-    "spdx-expression-parse": "^4.0.0",
-    "typescript": "^6.0.3"
+    "@transifex/api": "^8.1.0",
+    "@types/adm-zip": "^0.6.0",
+    "@types/ejs": "^3.1.5",
+    "@types/express": "^5.0.6",
+    "@types/markdown-it": "^14.2.0",
+    "@types/node": "^26.6.12",
+    "@types/spdx-expression-parse": "^4.0.0",
+    "oxlint": "^1.97.0",
+    "prettier": "^3.10.2",
+    "spdx-expression-parse": "^5.0.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   }
 }

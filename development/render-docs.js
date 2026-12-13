@@ -17,7 +17,7 @@ const md = new MarkdownIt({
   breaks: true,
 });
 
-md.renderer.rules.fence = function (tokens, idx, options, env, self) {
+md.renderer.rules.fence = function (tokens, idx, options, env, _self) {
   const token = tokens[idx];
 
   if (token.info === "scratch") {

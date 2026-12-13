@@ -92,7 +92,7 @@
         name: Scratch.translate("Webhooks"),
         color1: "#C73A63",
         menuIconURI: icon,
-        docsURI: "https://extensions.turbowarp.org/CubesterYT/Webhooks",
+        docsURI: "https://extensions.sailfish.studio/CubesterYT/Webhooks",
 
         blocks: [
           "---",

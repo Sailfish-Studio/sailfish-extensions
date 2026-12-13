@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn"
+  },
+  "ignorePatterns": [
+    "build/**",
+    "build-l10n/**",
+    "node_modules/**",
+    "samples/**",
+    "translations/**",
+    "website/test/**",
+    "extensions/**/*.js",
+    "build-snippets/**"
+  ]
+}

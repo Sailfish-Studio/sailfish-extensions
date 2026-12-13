@@ -8,7 +8,7 @@
 (function (Scratch) {
   "use strict";
 
-  // If you make any changes to the TurboWarp/extensions version of this extension,
+  // If you make any changes to the Sailfish-Studio/extensions version of this extension,
   // regardless of how small, please increment the version number.
 
   /*
@@ -2016,7 +2016,7 @@ void main() {
         const url = new URL(location.href);
         url.searchParams.set(
           "project_url",
-          "https://extensions.turbowarp.org/samples/Simple3D%20template.sb3"
+          "https://extensions.sailfish.studio/samples/Simple3D%20template.sb3"
         );
         // Exempted from Scratch.openWindow as it is in response to a user gesture and it does not
         // bring in third-party websites at all.
@@ -3739,7 +3739,7 @@ void main() {
       arguments: {
         TEXURL: {
           type: ArgumentType.STRING,
-          defaultValue: "https://extensions.turbowarp.org/dango.png",
+          defaultValue: "https://extensions.sailfish.studio/dango.png",
         },
       },
       def: function ({ TEXURL }, { target }) {
@@ -5233,7 +5233,7 @@ void main() {
     color1: "#5CB1D6",
     color2: "#47A8D1",
     color3: "#2E8EB8",
-    docsURI: "https://extensions.turbowarp.org/Xeltalliv/simple3D",
+    docsURI: "https://extensions.sailfish.studio/Xeltalliv/simple3D",
     blocks: definitions,
     menus: {
       fonts: {
@@ -5488,7 +5488,7 @@ void main() {
         "Pixel",
         "Scratch",
       ];
-      // Based on https://github.com/TurboWarp/extensions/blob/a6f5944f52163792780ae550fbf2822ce425714d/extensions/lab/text.js#L1198-L1205
+      // Based on https://github.com/Sailfish-Studio/sailfish-extensions/blob/a6f5944f52163792780ae550fbf2822ce425714d/extensions/lab/text.js#L1198-L1205
       const customFonts = runtime.fontManager
         ? runtime.fontManager.getFonts().map((i) => ({
             text: i.name,
@@ -5571,7 +5571,7 @@ void main() {
       );
       if (
         runtime.extensionManager.isExtensionURLLoaded(
-          "https://extensions.turbowarp.org/Xeltalliv/simple3D.js"
+          "https://extensions.sailfish.studio/Xeltalliv/simple3D.js"
         )
       ) {
         alert(

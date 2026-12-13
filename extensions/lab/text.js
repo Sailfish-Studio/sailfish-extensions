@@ -1152,7 +1152,7 @@
               "alignment",
             ],
           },
-          // TurboWarp menus (acceptReporters: true)
+          // Sailfish Studio menus (acceptReporters: true)
           twAnimate: {
             acceptReporters: true,
             items: [

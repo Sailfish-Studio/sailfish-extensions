@@ -6,7 +6,7 @@ import AdmZip from "adm-zip";
 import chokidar from "chokidar";
 import spdxParser from "spdx-expression-parse";
 import { imageSize } from "image-size";
-import ExtendedJSON from "@sailfish/json";
+import * as ExtendedJSON from "@sailfish/json";
 import compatibilityAliases from "./compatibility-aliases.js";
 import parseMetadata from "./parse-extension-metadata.js";
 import parseTranslations from "./parse-extension-translations.js";
@@ -278,7 +278,7 @@ class ExtensionFile extends BuildFile {
     try {
       // Don't care about the result for now -- just see if it parses.
       spdxParser(metadata.license);
-    } catch (e) {
+    } catch {
       throw new Error(
         `${metadata.license} is not a valid SPDX license. Did you typo it? It is case sensitive. We recommend using // License: MPL-2.0`
       );
@@ -387,7 +387,7 @@ class HomepageFile extends BuildFile {
     this.host =
       mode === "development"
         ? "http://localhost:8000/"
-        : "https://extensions.turbowarp.org/";
+        : "https://extensions.sailfish.studio/";
   }
 
   getType() {
@@ -403,7 +403,7 @@ class HomepageFile extends BuildFile {
   }
 
   getRunExtensionURL(extensionSlug) {
-    return `https://turbowarp.org/editor?extension=${this.getFullExtensionURL(
+    return `https://sailfish.studio/editor?extension=${this.getFullExtensionURL(
       extensionSlug
     )}`;
   }
@@ -414,7 +414,7 @@ class HomepageFile extends BuildFile {
    */
   getRunSampleURL(sampleFile) {
     const path = encodeURIComponent(`samples/${sampleFile.getSlug()}`);
-    return `https://turbowarp.org/editor?project_url=${this.host}${path}`;
+    return `https://sailfish.studio/editor?project_url=${this.host}${path}`;
   }
 
   read() {
@@ -599,7 +599,7 @@ class SitemapFile extends BuildFile {
         if (a.length > b.length) return 1;
         return a - b;
       })
-      .map((path) => `https://extensions.turbowarp.org${path}`)
+      .map((path) => `https://extensions.sailfish.studio${path}`)
       .map((absoluteURL) => `<url><loc>${absoluteURL}</loc></url>`)
       .join("\n");
 
@@ -653,7 +653,7 @@ class SampleFile extends BuildFile {
 
     for (const url of urls) {
       if (
-        !url.startsWith("https://extensions.turbowarp.org/") ||
+        !url.startsWith("https://extensions.sailfish.studio/") ||
         !url.endsWith(".js")
       ) {
         throw new Error(`Invalid extension URL for sample: ${url}`);

@@ -1324,7 +1324,7 @@
           parentExtension._parseProjectShaders();
         };
 
-        //Doing this to remedy the janky turbowarp saving system.
+        //Doing this to remedy the janky sailfish saving system.
         parentExtension.getShaders = () => {
           return parentExtension.shaders;
         };
@@ -1351,7 +1351,7 @@
         parentExtension.shaders = runtime.extensionStorage["penP"].shaders;
         parentExtension.prefixes = runtime.extensionStorage["penP"].prefixes;
 
-        //Remedy for the turbowarp saving system being jank.
+        //Remedy for the sailfish saving system being jank.
         parentExtension.getShaders = () => {
           parentExtension.shaders = runtime.extensionStorage["penP"].shaders;
           return runtime.extensionStorage["penP"].shaders;
@@ -1766,7 +1766,7 @@
             arguments: {
               dataURI: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://extensions.turbowarp.org/dango.png",
+                defaultValue: "https://extensions.sailfish.studio/dango.png",
               },
               name: {
                 type: Scratch.ArgumentType.STRING,
@@ -5010,12 +5010,12 @@
       this._menuBarBackground = Scratch.extensions.isPenguinMod
         ? //This is penguinmod blue
           this._handlePMvsEM("--menu-bar-background")
-        : //Turbowarp
+        : //Sailfish Studio
           "var(--menu-bar-background)";
 
       //Of course due to the GUI version differences I need to conduct some checks on these
       this._defaultBackgroundColor = Scratch.extensions.isPenguinMod
-        ? //Wierd old turbowarp vm thingy right here
+        ? //Wierd old sailfish vm thingy right here
           document.body.getAttribute("theme") == "dark"
           ? "var(--ui-primary)"
           : "white"

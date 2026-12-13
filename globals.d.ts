@@ -143,7 +143,7 @@ interface Window {
 
 declare namespace Scratch.extensions {
   /**
-   * Most extensions fail the type checking of @turbowarp/types-tw's default register().
+   * Most extensions fail the type checking of @sailfish/types-tw's default register().
    * That error generally isn't very useful - so for now we'll just add this overload so
    * that those errors don't appear.
    */

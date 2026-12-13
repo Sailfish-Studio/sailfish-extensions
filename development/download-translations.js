@@ -199,7 +199,7 @@ const persistentFetch = async (url) => {
       const res = await fetch(url);
       const json = await res.json();
       return json;
-    } catch (e) {
+    } catch {
       const sleepFor = Math.random() * 2 ** i * 1000;
       await sleep(sleepFor);
     }
