@@ -7,8 +7,8 @@
 (async function (Scratch) {
   "use strict";
 
-  // @ts-expect-error - not typed yet
-  const JSZip = Scratch.vm.exports.JSZip;
+  // JSZip is loaded on demand by the VM now (issue sailfish-vm#4).
+  const JSZip = await Scratch.vm.loadJSZip();
 
   /*!
     (The MIT License)
