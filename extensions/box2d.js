@@ -13336,7 +13336,7 @@
           default: "Physics",
           description: "Label for the Griffpatch extension category",
         }),
-        docsURI: "https://extensions.sailfish.studio/box2d",
+        docsURI: "https://sailfish-extensions.pages.dev/box2d",
         menuIconURI: menuIconURI,
         blockIconURI: blockIconURI,
         externalCommunication: false,

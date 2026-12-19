@@ -2016,7 +2016,7 @@ void main() {
         const url = new URL(location.href);
         url.searchParams.set(
           "project_url",
-          "https://extensions.sailfish.studio/samples/Simple3D%20template.sb3"
+          "https://sailfish-extensions.pages.dev/samples/Simple3D%20template.sb3"
         );
         // Exempted from Scratch.openWindow as it is in response to a user gesture and it does not
         // bring in third-party websites at all.
@@ -3739,7 +3739,7 @@ void main() {
       arguments: {
         TEXURL: {
           type: ArgumentType.STRING,
-          defaultValue: "https://extensions.sailfish.studio/dango.png",
+          defaultValue: "https://sailfish-extensions.pages.dev/dango.png",
         },
       },
       def: function ({ TEXURL }, { target }) {
@@ -5233,7 +5233,7 @@ void main() {
     color1: "#5CB1D6",
     color2: "#47A8D1",
     color3: "#2E8EB8",
-    docsURI: "https://extensions.sailfish.studio/Xeltalliv/simple3D",
+    docsURI: "https://sailfish-extensions.pages.dev/Xeltalliv/simple3D",
     blocks: definitions,
     menus: {
       fonts: {
@@ -5571,7 +5571,7 @@ void main() {
       );
       if (
         runtime.extensionManager.isExtensionURLLoaded(
-          "https://extensions.sailfish.studio/Xeltalliv/simple3D.js"
+          "https://sailfish-extensions.pages.dev/Xeltalliv/simple3D.js"
         )
       ) {
         alert(

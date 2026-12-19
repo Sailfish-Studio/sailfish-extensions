@@ -445,7 +445,7 @@
             arguments: {
               url: {
                 type: ArgumentType.STRING,
-                defaultValue: "https://extensions.sailfish.studio/hello.txt",
+                defaultValue: "https://sailfish-extensions.pages.dev/hello.txt",
               },
             },
             text: Scratch.translate("send request to [url]"),

@@ -35,7 +35,7 @@
         color1: "#f54242",
         color2: "#f54242",
         color3: "#f54242",
-        docsURI: "https://extensions.sailfish.studio/TheShovel/ShovelUtils",
+        docsURI: "https://sailfish-extensions.pages.dev/TheShovel/ShovelUtils",
         blocks: [
           {
             opcode: "importImage",
@@ -44,7 +44,7 @@
             arguments: {
               TEXT: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://extensions.sailfish.studio/dango.png",
+                defaultValue: "https://sailfish-extensions.pages.dev/dango.png",
               },
               NAME: {
                 type: Scratch.ArgumentType.STRING,
@@ -96,7 +96,7 @@
             arguments: {
               TEXT: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://extensions.sailfish.studio/meow.mp3",
+                defaultValue: "https://sailfish-extensions.pages.dev/meow.mp3",
               },
               NAME: {
                 type: Scratch.ArgumentType.STRING,
@@ -112,7 +112,7 @@
               TEXT: {
                 type: Scratch.ArgumentType.STRING,
                 defaultValue:
-                  "https://extensions.sailfish.studio/samples/Box2D.sb3",
+                  "https://sailfish-extensions.pages.dev/samples/Box2D.sb3",
               },
             },
           },
@@ -123,7 +123,7 @@
             arguments: {
               TEXT: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://extensions.sailfish.studio/utilities.js",
+                defaultValue: "https://sailfish-extensions.pages.dev/utilities.js",
               },
             },
           },

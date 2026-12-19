@@ -2,10 +2,10 @@
 
 To learn how to write custom extensions, see our documentation:
 
- - https://docs.sailfish.studio/development/extensions/introduction
- - https://docs.sailfish.studio/development/extensions/unsandboxed
- - https://docs.sailfish.studio/development/extensions/compatibility
- - https://docs.sailfish.studio/development/extensions/better-development-server
+ - https://sailfish-docs.pages.dev/development/extensions/introduction
+ - https://sailfish-docs.pages.dev/development/extensions/unsandboxed
+ - https://sailfish-docs.pages.dev/development/extensions/compatibility
+ - https://sailfish-docs.pages.dev/development/extensions/better-development-server
  - and more in the sidebar of those pages
 
 The rest of this page is about this specific repository.
@@ -88,7 +88,7 @@ You must use line comments; block comments `/* */` will not work. These fields a
 
 ## Translations
 
-Extensions should support being translated into any language. The development server and [volunteer translators](https://docs.sailfish.studio/translate) will handle the hard part. The developer's job is to use `Scratch.translate()` for any string that should be translated, such as block text or labels. Here's some examples to explain the idea:
+Extensions should support being translated into any language. The development server and [volunteer translators](https://sailfish-docs.pages.dev/translate) will handle the hard part. The developer's job is to use `Scratch.translate()` for any string that should be translated, such as block text or labels. Here's some examples to explain the idea:
 
 ```js
 // For simple strings that can be understood without additional context,
@@ -128,7 +128,7 @@ Add your extension's path (without `extensions/` and without `.js`) to `extensio
 
 New extensions do not need an image for the library, but they are encouraged. Put any image in the `images` folder with the same folder name and file name but different file extension as the extension's JavaScript. For example, if your extension's code is in `extensions/TestMuffin/fetch.js`, the image would be `images/TestMuffin/fetch.svg` or `images/TestMuffin/fetch.png`. The homepage generator will find this file automatically. Images are displayed in a 2:1 aspect ratio. SVG (preferred), PNG, or JPG are accepted. PNG or JPG should be 600x300 in resolution. Add attribution to `images/README.md` for yourself and anything not made by you. Images submitted to this repository must be licensed under the [GNU General Public License version 3](licenses/GPL-3.0.txt). Avoid text if possible since these images can't be translated.
 
-Most extensions shouldn't need external documentation -- it should be obvious what to do just by looking at the blocks. That said, some do need more explanation. Documentation is written in markdown and placed in the `docs` folder with a similar layout to images. For example, documentation for `extensions/TestMuffin/fetch.js` would be `docs/TestMuffin/fetch.md`. Our version of markdown is extended to allow rendering [scratchblocks](https://scratchblocks.github.io/). Just look at the existing documentation for syntax examples. It's not a perfect experience: block colors have to be manually copied, and icons aren't supported, but it's better than what we had before. Once you put your markdown there, you can set a `docsURI` like `https://extensions.sailfish.studio/TestMuffin/fetch`.
+Most extensions shouldn't need external documentation -- it should be obvious what to do just by looking at the blocks. That said, some do need more explanation. Documentation is written in markdown and placed in the `docs` folder with a similar layout to images. For example, documentation for `extensions/TestMuffin/fetch.js` would be `docs/TestMuffin/fetch.md`. Our version of markdown is extended to allow rendering [scratchblocks](https://scratchblocks.github.io/). Just look at the existing documentation for syntax examples. It's not a perfect experience: block colors have to be manually copied, and icons aren't supported, but it's better than what we had before. Once you put your markdown there, you can set a `docsURI` like `https://sailfish-extensions.pages.dev/TestMuffin/fetch`.
 
 Static resources such as example resources used by extensions go in the `website` folder. They are copied to the final website without any additional processing.
 

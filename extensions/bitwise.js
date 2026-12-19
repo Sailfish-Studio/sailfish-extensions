@@ -35,7 +35,7 @@
 
         color1: "#17cde6",
 
-        docsURI: "https://extensions.sailfish.studio/bitwise",
+        docsURI: "https://sailfish-extensions.pages.dev/bitwise",
         menuIconURI: icon,
 
         externalCommunication: false,

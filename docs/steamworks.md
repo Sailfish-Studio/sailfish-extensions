@@ -11,7 +11,7 @@ This extension was not created by and is not supported by Valve.
 
 ## Enabling Steamworks
 
-The Steamworks SDK will be automatically downloaded and enabled when a project using the Steamworks extension is put into the [Sailfish Studio Packager](https://packager.sailfish.studio/). You'll be asked to provide your game's App ID, which you can find on the Steamworks website. If you don't have an App ID yet, [use the demo game](#demo-game). You will also need to select one of these environments:
+The Steamworks SDK will be automatically downloaded and enabled when a project using the Steamworks extension is put into the [Sailfish Studio Packager](https://sailfish-packager.pages.dev/). You'll be asked to provide your game's App ID, which you can find on the Steamworks website. If you don't have an App ID yet, [use the demo game](#demo-game). You will also need to select one of these environments:
 
  - Electron Windows application (64-bit)
  - Electron macOS application

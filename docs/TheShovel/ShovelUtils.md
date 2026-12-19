@@ -21,28 +21,28 @@ import sprite from [Link or data uri here]
 Imports a sprite into the project using a DataURI or link. Be mindful of sprite names; having two or more sprites with the same name can cause issues.
 
 ```scratch
-import image from [https://extensions.sailfish.studio/dango.png] name [Dango]
+import image from [https://sailfish-extensions.pages.dev/dango.png] name [Dango]
 ```
 
 Imports a costume from a PNG, Bitmap, or JPEG. **Does not work with SVGS**. The costume imports into the current sprite/backdrop the user has selected.
 
 ```scratch
-import sound from [https://extensions.sailfish.studio/meow.mp3] name [Meow]
+import sound from [https://sailfish-extensions.pages.dev/meow.mp3] name [Meow]
 ```
 
 Imports a sound from any Scratch-compatible sound file. The sound imports into the current sprite/backdrop the user has selected.
 
 ```scratch
-import project from [https://extensions.sailfish.studio/samples/Box2D.sb3]
+import project from [https://sailfish-extensions.pages.dev/samples/Box2D.sb3]
 ```
 
 Imports a full project from a link. This project will completely replace the contents of the current one. If the project is unsandboxed, it will ask permission before swapping contents.
 
 ```scratch
-load extension from [https://extensions.sailfish.studio/utilities.js]
+load extension from [https://sailfish-extensions.pages.dev/utilities.js]
 ```
 
-Imports any extension from a link. Extensions from the [Extension Gallery](https://extensions.sailfish.studio) can run unsandboxed, and don't require permission to import.
+Imports any extension from a link. Extensions from the [Extension Gallery](https://sailfish-extensions.pages.dev) can run unsandboxed, and don't require permission to import.
 
 ## Other Ways to Modify The Project
 

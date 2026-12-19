@@ -81,7 +81,7 @@
       return {
         id: "cst1229zip",
         name: Scratch.translate("Zip"),
-        docsURI: "https://extensions.sailfish.studio/CST1229/zip",
+        docsURI: "https://sailfish-extensions.pages.dev/CST1229/zip",
 
         blockIconURI: extIcon,
 
@@ -116,7 +116,7 @@
               DATA: {
                 type: Scratch.ArgumentType.STRING,
                 // defaultValue: "http:/localhost:8000/hello.zip",
-                defaultValue: "https://extensions.sailfish.studio/hello.zip",
+                defaultValue: "https://sailfish-extensions.pages.dev/hello.zip",
               },
               NAME: {
                 type: Scratch.ArgumentType.STRING,
@@ -155,7 +155,7 @@
               DATA: {
                 type: Scratch.ArgumentType.STRING,
                 // defaultValue: "http:/localhost:8000/hello.zip",
-                defaultValue: "https://extensions.sailfish.studio/hello.zip",
+                defaultValue: "https://sailfish-extensions.pages.dev/hello.zip",
               },
             },
           },

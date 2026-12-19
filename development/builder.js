@@ -27,6 +27,15 @@ import generateBuildSnippetJS from "./build-snippets.js";
  * @typedef {'development'|'production'|'desktop'} Mode
  */
 
+// Deployment origins. The default points at the Cloudflare Pages deployments;
+// override with SAILFISH_EXTENSIONS_ORIGIN / SAILFISH_EDITOR_ORIGIN when
+// deploying under different hostnames (for example a custom domain).
+const EXTENSIONS_ORIGIN = (
+  process.env.SAILFISH_EXTENSIONS_ORIGIN || "https://sailfish-extensions.pages.dev"
+).replace(/\/+$/, "");
+const EDITOR_ORIGIN =
+  process.env.SAILFISH_EDITOR_ORIGIN || "https://sailfish-studio.pages.dev/editor";
+
 /**
  * @typedef TranslatableString
  * @property {string} string The English version of the string
@@ -385,9 +394,7 @@ class HomepageFile extends BuildFile {
     this.mode = mode;
 
     this.host =
-      mode === "development"
-        ? "http://localhost:8000/"
-        : "https://extensions.sailfish.studio/";
+      mode === "development" ? "http://localhost:8000/" : `${EXTENSIONS_ORIGIN}/`;
   }
 
   getType() {
@@ -403,9 +410,7 @@ class HomepageFile extends BuildFile {
   }
 
   getRunExtensionURL(extensionSlug) {
-    return `https://sailfish.studio/editor?extension=${this.getFullExtensionURL(
-      extensionSlug
-    )}`;
+    return `${EDITOR_ORIGIN}?extension=${this.getFullExtensionURL(extensionSlug)}`;
   }
 
   /**
@@ -414,7 +419,7 @@ class HomepageFile extends BuildFile {
    */
   getRunSampleURL(sampleFile) {
     const path = encodeURIComponent(`samples/${sampleFile.getSlug()}`);
-    return `https://sailfish.studio/editor?project_url=${this.host}${path}`;
+    return `${EDITOR_ORIGIN}?project_url=${this.host}${path}`;
   }
 
   read() {
@@ -599,7 +604,7 @@ class SitemapFile extends BuildFile {
         if (a.length > b.length) return 1;
         return a - b;
       })
-      .map((path) => `https://extensions.sailfish.studio${path}`)
+      .map((path) => `${EXTENSIONS_ORIGIN}${path}`)
       .map((absoluteURL) => `<url><loc>${absoluteURL}</loc></url>`)
       .join("\n");
 
@@ -653,7 +658,7 @@ class SampleFile extends BuildFile {
 
     for (const url of urls) {
       if (
-        !url.startsWith("https://extensions.sailfish.studio/") ||
+        !url.startsWith(`${EXTENSIONS_ORIGIN}/`) ||
         !url.endsWith(".js")
       ) {
         throw new Error(`Invalid extension URL for sample: ${url}`);

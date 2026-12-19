@@ -1067,7 +1067,7 @@
             arguments: {
               url: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://extensions.sailfish.studio/hello.txt",
+                defaultValue: "https://sailfish-extensions.pages.dev/hello.txt",
               },
             },
           },
@@ -1086,7 +1086,7 @@
               },
               url: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://extensions.sailfish.studio/hello.txt",
+                defaultValue: "https://sailfish-extensions.pages.dev/hello.txt",
               },
               data: {
                 type: Scratch.ArgumentType.STRING,

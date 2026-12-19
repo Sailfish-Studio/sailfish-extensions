@@ -20,7 +20,7 @@
         color1: "#136C9F",
         color2: "#105e8c",
         color3: "#0d486b",
-        docsURI: "https://extensions.sailfish.studio/steamworks",
+        docsURI: "https://sailfish-extensions.pages.dev/steamworks",
         blocks: [
           {
             blockType: Scratch.BlockType.BOOLEAN,

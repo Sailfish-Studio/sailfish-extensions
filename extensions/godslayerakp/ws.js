@@ -105,7 +105,7 @@
         id: "gsaWebsocket",
         // eslint-disable-next-line extension/should-translate
         name: "WebSocket",
-        docsURI: "https://extensions.sailfish.studio/godslayerakp/ws",
+        docsURI: "https://sailfish-extensions.pages.dev/godslayerakp/ws",
         color1: "#307eff",
         color2: "#2c5eb0",
         blocks: [

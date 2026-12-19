@@ -118,7 +118,7 @@
               },
               URL: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://extensions.sailfish.studio/Lobster.woff2",
+                defaultValue: "https://sailfish-extensions.pages.dev/Lobster.woff2",
               },
               BACKUP: {
                 type: Scratch.ArgumentType.STRING,

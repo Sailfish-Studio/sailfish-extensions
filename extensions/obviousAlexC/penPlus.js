@@ -1766,7 +1766,7 @@
             arguments: {
               dataURI: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://extensions.sailfish.studio/dango.png",
+                defaultValue: "https://sailfish-extensions.pages.dev/dango.png",
               },
               name: {
                 type: Scratch.ArgumentType.STRING,

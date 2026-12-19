@@ -46,7 +46,7 @@
             arguments: {
               IMAGEURL: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://extensions.sailfish.studio/robot.png",
+                defaultValue: "https://sailfish-extensions.pages.dev/robot.png",
               },
             },
             disableMonitor: true,

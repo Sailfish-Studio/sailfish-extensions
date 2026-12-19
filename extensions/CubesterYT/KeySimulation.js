@@ -99,7 +99,7 @@
         color1: "#BF0000",
         color2: "#800000",
         menuIconURI: icon,
-        docsURI: "https://extensions.sailfish.studio/CubesterYT/KeySimulation",
+        docsURI: "https://sailfish-extensions.pages.dev/CubesterYT/KeySimulation",
 
         externalCommunication: false,
         blocks: [

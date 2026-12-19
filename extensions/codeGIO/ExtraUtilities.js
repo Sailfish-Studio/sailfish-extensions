@@ -141,7 +141,7 @@
             arguments: {
               one: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://sailfish.studio/",
+                defaultValue: "https://sailfish-studio.pages.dev/",
               },
             },
           },
@@ -153,7 +153,7 @@
             arguments: {
               one: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://sailfish.studio/",
+                defaultValue: "https://sailfish-studio.pages.dev/",
               },
             },
           },

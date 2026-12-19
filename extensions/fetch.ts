@@ -21,7 +21,7 @@
             arguments: {
               URL: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://extensions.sailfish.studio/hello.txt",
+                defaultValue: "https://sailfish-extensions.pages.dev/hello.txt",
               },
             },
           },

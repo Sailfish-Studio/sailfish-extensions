@@ -347,7 +347,7 @@
               URL: {
                 type: Scratch.ArgumentType.STRING,
                 defaultValue:
-                  "https://extensions.sailfish.studio/Skyhigh173/json.js",
+                  "https://sailfish-extensions.pages.dev/Skyhigh173/json.js",
               },
             },
           },

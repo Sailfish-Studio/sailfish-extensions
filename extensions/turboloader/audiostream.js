@@ -38,7 +38,7 @@
             arguments: {
               URL: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://extensions.sailfish.studio/meow.mp3",
+                defaultValue: "https://sailfish-extensions.pages.dev/meow.mp3",
               },
             },
           },

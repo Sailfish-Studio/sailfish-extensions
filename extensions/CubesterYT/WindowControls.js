@@ -54,7 +54,7 @@
         color2: "#298ec2",
         color3: "#2081b3",
         menuIconURI: icon,
-        docsURI: "https://extensions.sailfish.studio/CubesterYT/WindowControls",
+        docsURI: "https://sailfish-extensions.pages.dev/CubesterYT/WindowControls",
 
         externalCommunication: false,
         blocks: [

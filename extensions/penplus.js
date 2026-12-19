@@ -36,7 +36,7 @@ Other various small fixes
   const canvas = runtime.renderer.canvas;
   const gl = runtime.renderer._gl;
 
-  const EXAMPLE_IMAGE = "https://extensions.sailfish.studio/dango.png";
+  const EXAMPLE_IMAGE = "https://sailfish-extensions.pages.dev/dango.png";
 
   const blankImage =
     "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAYAAABytg0kAAAAAXNSR0IArs4c6QAAABRJREFUGFdj/P///38GBgYGRhgDAFfVB/vDfnUlAAAAAElFTkSuQmCC";

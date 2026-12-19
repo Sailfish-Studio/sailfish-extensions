@@ -24,7 +24,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "upload-translations": "bun development/upload-translations.js",
-    "download-translations": "bun development/download-translations.js"
+    "download-translations": "bun development/download-translations.js",
+    "deploy:pages": "bun run build && bunx wrangler@4 pages deploy build --project-name sailfish-extensions --branch main"
   },
   "dependencies": {
     "@sailfish/json": "github:Sailfish-Studio/sailfish-json#main",

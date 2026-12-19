@@ -5,7 +5,7 @@
       return {
         id: 'testbutton',
         name: 'test 123',
-        docsURI: 'https://extensions.sailfish.studio',
+        docsURI: 'https://sailfish-extensions.pages.dev',
         blocks: [
           {
             blockType: Scratch.BlockType.BUTTON,

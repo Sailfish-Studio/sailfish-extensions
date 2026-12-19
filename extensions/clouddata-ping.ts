@@ -96,7 +96,7 @@
             arguments: {
               SERVER: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "wss://clouddata.sailfish.studio",
+                defaultValue: "wss://sailfish-cloud.pages.dev",
               },
             },
           },

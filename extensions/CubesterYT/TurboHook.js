@@ -27,7 +27,7 @@
         color2: "#2f39a1",
         color3: "#28318f",
         menuIconURI: icon,
-        docsURI: "https://extensions.sailfish.studio/CubesterYT/TurboHook",
+        docsURI: "https://sailfish-extensions.pages.dev/CubesterYT/TurboHook",
 
         blocks: [
           {

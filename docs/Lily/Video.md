@@ -7,7 +7,7 @@ Unlike costumes, videos are temporary. As in, they are not loaded when the proje
 ## Video Management
 
 ```scratch
-load video from URL [https://extensions.sailfish.studio/dango.mp4] as [my video] :: #557882
+load video from URL [https://sailfish-extensions.pages.dev/dango.mp4] as [my video] :: #557882
 ```
 
 Videos can be imported using this block.

@@ -386,7 +386,7 @@
             arguments: {
               URL: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://extensions.sailfish.studio/dango.png",
+                defaultValue: "https://sailfish-extensions.pages.dev/dango.png",
               },
             },
           },
@@ -400,7 +400,7 @@
             arguments: {
               URL: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: "https://extensions.sailfish.studio/dango.png",
+                defaultValue: "https://sailfish-extensions.pages.dev/dango.png",
               },
             },
           },
